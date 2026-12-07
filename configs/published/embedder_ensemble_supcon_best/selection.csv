@@ -1,0 +1,6 @@
+class,epoch_selected_on_fold9,fold9_f1_of_class,n_epochs_trained
+CD,8,0.7577,20
+HYP,2,0.6352,20
+MI,7,0.7578,20
+NORM,8,0.8588,20
+STTC,4,0.7440,20

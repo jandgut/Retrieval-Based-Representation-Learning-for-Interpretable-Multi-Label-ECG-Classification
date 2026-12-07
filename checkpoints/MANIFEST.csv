@@ -1,0 +1,14 @@
+file,source_role,size_bytes,sha256
+delineator/unet_segmentation_model_acc-89.39.pt,"U-Net 3+ P/QRS/T delineator (prepare_dataset.py, preprocess_external_chapman_georgia.py)",36155069,205a50154b557ba2e6e0e395234a6dfd46c9e44179e0de29d476513428e229a8
+published/embedder_ensemble_supcon_best/args.json,"superclass ensemble training arguments",815,6f229ccae52ecd7c7981e0af05cabf00f56258657a43770d7033f821059a7ff2
+published/embedder_ensemble_supcon_best/CD/best.pt,"superclass ensemble encoder for class CD, published (Tables 1, 5); weights + architecture kwargs",45229293,b4f5aa751a4cbbf77d838d8541de9218dca78673a07cbbe9e8ec8ed7d20de25f
+published/embedder_ensemble_supcon_best/HYP/best.pt,"superclass ensemble encoder for class HYP, published (Tables 1, 5); weights + architecture kwargs",45229293,f74a24345b5b9807a472e1d7f8423696dfa06f49f0798326a0bd768245d413b3
+published/embedder_ensemble_supcon_best/MI/best.pt,"superclass ensemble encoder for class MI, published (Tables 1, 5); weights + architecture kwargs",45229293,05a6f50cb73e428365cdafff42b9adde275acaccd8fda6f2cd33ef3e1c8ffda4
+published/embedder_ensemble_supcon_best/NORM/best.pt,"superclass ensemble encoder for class NORM, published (Tables 1, 5); weights + architecture kwargs",45229293,e9d73f1b055ddf2702c855cdb896e47e338bcc0185390c539abf1b58dc4774cc
+published/embedder_ensemble_supcon_best/STTC/best.pt,"superclass ensemble encoder for class STTC, published (Tables 1, 5); weights + architecture kwargs",45229293,a786568f8a69a9e98b10aa8a3cc111ff2c763e7cf865cd566c0c866596f358e1
+published/embedder_unsup_simclr_v2/args.json,"unsupervised SimCLR encoder, published (Tables 1, 5) — training arguments",986,7648ac16804f52c5206e2d3950f494f8dfae34f1b7cac8eb556021c3b8106626
+published/embedder_unsup_simclr_v2/best.pt,"unsupervised SimCLR encoder, published (Tables 1, 5); weights + architecture kwargs",45229293,44ec111f2ba3492831ad07df8bafbfeddc6ccb353a153f0776b2221909397538
+published/v3-aug-diff_test_0.7322/args.json,"supervised retrieval encoder, published (Tables 1-3, Fig. 3, reader pilot) — training arguments",887,2e4b1cdc59b5c5324d87724b41bf621576b9eadacb79aa459fe9900368465331
+published/v3-aug-diff_test_0.7322/best.pt,"supervised retrieval encoder, published (Tables 1-3, Fig. 3, reader pilot); weights + architecture kwargs",45229293,43b6c2de3ad96c72f8463eb2b24286864879ed079b6c95673b817c4fd88e82ff
+published/v3_classifier_baseline/args.json,"matched end-to-end classifier, published (Table 2) — training arguments",1048,5aed5468f378c6f30f12b22930df6748f632539627e5bbd77b237db006dfa5ea
+published/v3_classifier_baseline/best.pt,"matched end-to-end classifier, published (Table 2); weights only, architecture in args.json",44712945,c38e783b11a64c2f21f730751ad3b604997b7dae980a1e35e2e16932024ebf09

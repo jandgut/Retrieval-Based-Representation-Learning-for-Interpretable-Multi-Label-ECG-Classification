@@ -1,0 +1,23 @@
+# Direct dependencies, Python 3.14 (Linux x86_64). Every pin below has a prebuilt 3.14 wheel on PyPI
+# (checked 2026-11-19); --only-binary makes pip fail fast instead of compiling from source.
+#
+#   python3.14 -m venv .venv && source .venv/bin/activate
+#   pip install --upgrade pip
+#   pip install -r environment/requirements.txt
+#
+# Differences from the environment of the published runs (Python 3.10): numpy 2.2.6 -> 2.3.5 and
+# scipy 1.15.3 -> 1.16.3 (no 3.14 wheels for the older versions). Everything else is unchanged.
+# torch 2.9.1 from PyPI is the CUDA 12.8 build; for another CUDA version:
+#   pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cu126
+
+--only-binary :all:
+
+torch==2.9.1
+numpy==2.3.5
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.7.2
+faiss-cpu==1.13.2
+matplotlib==3.10.8
+tqdm==4.67.1
+wfdb==4.3.0

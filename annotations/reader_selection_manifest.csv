@@ -1,0 +1,101 @@
+ecg_id,bucket,reference_annotation,n_reference_labels,filename_hr,strat_fold,out_path
+122,only_NORM,NORM,1,records500/00000/00122_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_00122.png
+582,only_NORM,NORM,1,records500/00000/00582_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_00582.png
+1084,only_NORM,NORM,1,records500/01000/01084_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_01084.png
+2455,only_NORM,NORM,1,records500/02000/02455_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_02455.png
+3926,only_NORM,NORM,1,records500/03000/03926_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_03926.png
+4822,only_NORM,NORM,1,records500/04000/04822_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_04822.png
+9286,only_NORM,NORM,1,records500/09000/09286_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_09286.png
+12034,only_NORM,NORM,1,records500/12000/12034_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_12034.png
+16187,only_NORM,NORM,1,records500/16000/16187_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_16187.png
+16865,only_NORM,NORM,1,records500/16000/16865_hr,10,ptbxl_testset_fullsignal_plots/only_NORM/ecg_16865.png
+116,only_STTC,STTC,1,records500/00000/00116_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_00116.png
+499,only_STTC,STTC,1,records500/00000/00499_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_00499.png
+4687,only_STTC,STTC,1,records500/04000/04687_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_04687.png
+7054,only_STTC,STTC,1,records500/07000/07054_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_07054.png
+10196,only_STTC,STTC,1,records500/10000/10196_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_10196.png
+13238,only_STTC,STTC,1,records500/13000/13238_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_13238.png
+16119,only_STTC,STTC,1,records500/16000/16119_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_16119.png
+16658,only_STTC,STTC,1,records500/16000/16658_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_16658.png
+17648,only_STTC,STTC,1,records500/17000/17648_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_17648.png
+19209,only_STTC,STTC,1,records500/19000/19209_hr,10,ptbxl_testset_fullsignal_plots/only_STTC/ecg_19209.png
+1219,only_HYP,HYP,1,records500/01000/01219_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_01219.png
+1307,only_HYP,HYP,1,records500/01000/01307_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_01307.png
+1785,only_HYP,HYP,1,records500/01000/01785_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_01785.png
+5911,only_HYP,HYP,1,records500/05000/05911_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_05911.png
+6180,only_HYP,HYP,1,records500/06000/06180_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_06180.png
+6427,only_HYP,HYP,1,records500/06000/06427_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_06427.png
+7916,only_HYP,HYP,1,records500/07000/07916_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_07916.png
+10180,only_HYP,HYP,1,records500/10000/10180_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_10180.png
+18017,only_HYP,HYP,1,records500/18000/18017_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_18017.png
+20369,only_HYP,HYP,1,records500/20000/20369_hr,10,ptbxl_testset_fullsignal_plots/only_HYP/ecg_20369.png
+2433,only_CD,CD,1,records500/02000/02433_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_02433.png
+8185,only_CD,CD,1,records500/08000/08185_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_08185.png
+13612,only_CD,CD,1,records500/13000/13612_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_13612.png
+15438,only_CD,CD,1,records500/15000/15438_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_15438.png
+15798,only_CD,CD,1,records500/15000/15798_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_15798.png
+16100,only_CD,CD,1,records500/16000/16100_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_16100.png
+16674,only_CD,CD,1,records500/16000/16674_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_16674.png
+18638,only_CD,CD,1,records500/18000/18638_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_18638.png
+19147,only_CD,CD,1,records500/19000/19147_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_19147.png
+19920,only_CD,CD,1,records500/19000/19920_hr,10,ptbxl_testset_fullsignal_plots/only_CD/ecg_19920.png
+1769,only_MI,MI,1,records500/01000/01769_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_01769.png
+4866,only_MI,MI,1,records500/04000/04866_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_04866.png
+6231,only_MI,MI,1,records500/06000/06231_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_06231.png
+6903,only_MI,MI,1,records500/06000/06903_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_06903.png
+11799,only_MI,MI,1,records500/11000/11799_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_11799.png
+12285,only_MI,MI,1,records500/12000/12285_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_12285.png
+12841,only_MI,MI,1,records500/12000/12841_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_12841.png
+14382,only_MI,MI,1,records500/14000/14382_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_14382.png
+15549,only_MI,MI,1,records500/15000/15549_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_15549.png
+19334,only_MI,MI,1,records500/19000/19334_hr,10,ptbxl_testset_fullsignal_plots/only_MI/ecg_19334.png
+931,multilabel_random,"CD, NORM",2,records500/00000/00931_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_00931.png
+959,multilabel_random,"CD, MI",2,records500/00000/00959_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_00959.png
+975,multilabel_random,"CD, MI",2,records500/00000/00975_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_00975.png
+1014,multilabel_random,"CD, MI",2,records500/01000/01014_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_01014.png
+1447,multilabel_random,"HYP, MI",2,records500/01000/01447_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_01447.png
+1480,multilabel_random,"HYP, MI, STTC",3,records500/01000/01480_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_01480.png
+1961,multilabel_random,"HYP, MI",2,records500/01000/01961_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_01961.png
+2279,multilabel_random,"CD, STTC",2,records500/02000/02279_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_02279.png
+3035,multilabel_random,"CD, NORM",2,records500/03000/03035_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_03035.png
+3842,multilabel_random,"HYP, STTC",2,records500/03000/03842_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_03842.png
+3869,multilabel_random,"HYP, STTC",2,records500/03000/03869_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_03869.png
+4363,multilabel_random,"CD, HYP",2,records500/04000/04363_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_04363.png
+4546,multilabel_random,"CD, HYP",2,records500/04000/04546_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_04546.png
+6141,multilabel_random,"HYP, STTC",2,records500/06000/06141_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_06141.png
+6358,multilabel_random,"CD, NORM",2,records500/06000/06358_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_06358.png
+7471,multilabel_random,"MI, STTC",2,records500/07000/07471_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_07471.png
+7769,multilabel_random,"CD, HYP",2,records500/07000/07769_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_07769.png
+7861,multilabel_random,"HYP, MI, STTC",3,records500/07000/07861_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_07861.png
+8062,multilabel_random,"CD, HYP, STTC",3,records500/08000/08062_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_08062.png
+8281,multilabel_random,"CD, MI",2,records500/08000/08281_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_08281.png
+8501,multilabel_random,"HYP, STTC",2,records500/08000/08501_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_08501.png
+10401,multilabel_random,"CD, STTC",2,records500/10000/10401_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_10401.png
+10902,multilabel_random,"CD, MI, STTC",3,records500/10000/10902_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_10902.png
+11020,multilabel_random,"CD, HYP",2,records500/11000/11020_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_11020.png
+11605,multilabel_random,"CD, MI",2,records500/11000/11605_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_11605.png
+11681,multilabel_random,"CD, HYP, STTC",3,records500/11000/11681_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_11681.png
+12235,multilabel_random,"CD, MI",2,records500/12000/12235_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_12235.png
+12646,multilabel_random,"HYP, STTC",2,records500/12000/12646_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_12646.png
+12649,multilabel_random,"HYP, STTC",2,records500/12000/12649_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_12649.png
+12710,multilabel_random,"CD, MI",2,records500/12000/12710_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_12710.png
+13301,multilabel_random,"HYP, STTC",2,records500/13000/13301_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_13301.png
+13577,multilabel_random,"MI, STTC",2,records500/13000/13577_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_13577.png
+14585,multilabel_random,"MI, STTC",2,records500/14000/14585_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_14585.png
+14731,multilabel_random,"CD, MI",2,records500/14000/14731_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_14731.png
+14745,multilabel_random,"HYP, STTC",2,records500/14000/14745_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_14745.png
+15059,multilabel_random,"CD, MI",2,records500/15000/15059_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_15059.png
+15279,multilabel_random,"CD, MI, STTC",3,records500/15000/15279_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_15279.png
+15500,multilabel_random,"HYP, MI, STTC",3,records500/15000/15500_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_15500.png
+15573,multilabel_random,"CD, MI",2,records500/15000/15573_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_15573.png
+16357,multilabel_random,"CD, HYP, MI, STTC",4,records500/16000/16357_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_16357.png
+16465,multilabel_random,"CD, MI",2,records500/16000/16465_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_16465.png
+17298,multilabel_random,"HYP, STTC",2,records500/17000/17298_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_17298.png
+17870,multilabel_random,"CD, STTC",2,records500/17000/17870_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_17870.png
+17888,multilabel_random,"CD, NORM",2,records500/17000/17888_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_17888.png
+18019,multilabel_random,"MI, STTC",2,records500/18000/18019_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_18019.png
+18710,multilabel_random,"CD, MI",2,records500/18000/18710_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_18710.png
+19164,multilabel_random,"CD, STTC",2,records500/19000/19164_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_19164.png
+20224,multilabel_random,"CD, MI",2,records500/20000/20224_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_20224.png
+20646,multilabel_random,"CD, MI",2,records500/20000/20646_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_20646.png
+21764,multilabel_random,"CD, MI",2,records500/21000/21764_hr,10,ptbxl_testset_fullsignal_plots/multilabel_random/ecg_21764.png

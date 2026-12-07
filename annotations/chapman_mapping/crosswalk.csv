@@ -1,0 +1,95 @@
+code,name,role,records_all,records_in_kept
+426177001,SB — Sinus Bradycardia,"ignored (form/rhythm/other, no superclass, does not block NORM)",16559,6178
+426783006,SR — Sinus Rhythm,normal signal (NORM only if nothing else maps and no rhythm block),8125,7918
+164890007,AF — Atrial Flutter,"rhythm-only: blocks NORM, no superclass",8060,5766
+427084000,ST — Sinus Tachycardia,"ignored (form/rhythm/other, no superclass, does not block NORM)",7255,3154
+164934002,TWC — T wave Change,maps to STTC,7043,7043
+55827005,,maps to HYP,5401,5401
+55930002,,maps to STTC,4232,4232
+59931005,TWO — T wave opposite,maps to STTC,2877,2877
+427393009,SA — Sinus Irregularity,"rhythm-only: blocks NORM, no superclass",2550,558
+164889003,AFIB — Atrial Fibrillation,"rhythm-only: blocks NORM, no superclass",1780,1243
+429622005,STDD — ST drop down,maps to STTC,1668,1668
+39732003,ALS — Axis left shift,"ignored (form/rhythm/other, no superclass, does not block NORM)",1545,1008
+284470004,APB — atrial premature beats,"ignored (form/rhythm/other, no superclass, does not block NORM)",1312,899
+10370003,,"ignored (form/rhythm/other, no superclass, does not block NORM)",1182,508
+428750005,STTC — ST-T Change,maps to STTC,1158,1158
+270492004,1AVB — 1 degree atrioventricular block,maps to CD,1140,1140
+713427006,,maps to CD,1096,1096
+427172004,,"rhythm-only: blocks NORM, no superclass",1091,731
+164917005,AQW — abnormal Q wave,"ignored (form/rhythm/other, no superclass, does not block NORM)",1063,874
+251146004,LVQRSAL — lower voltage QRS in all lead,"ignored (form/rhythm/other, no superclass, does not block NORM)",1043,578
+47665007,ARS — Axis right shift,"ignored (form/rhythm/other, no superclass, does not block NORM)",853,464
+164930006,STE — ST extension,maps to STTC,801,801
+698252002,IVB — Intraventricular block,maps to CD,771,771
+426761007,SVT — Supraventricular Tachycardia,"rhythm-only: blocks NORM, no superclass",724,268
+61721007,,"ignored (form/rhythm/other, no superclass, does not block NORM)",653,414
+59118001,RBBB — right bundle branch block,maps to CD,649,649
+164873001,LVH — left ventricle hypertrophy,maps to HYP,647,647
+365413008,,"ignored (form/rhythm/other, no superclass, does not block NORM)",638,486
+111975006,QTIE — QT interval extension,maps to STTC,394,394
+6374002,,"rhythm-only: blocks NORM, no superclass",385,311
+445118002,,maps to CD,380,380
+428417006,ERV — Early repolarization of the ventricles,maps to STTC,366,366
+713422000,AT — Atrial Tachycardia,"ignored (form/rhythm/other, no superclass, does not block NORM)",297,203
+17338001,VPB — ventricular premature beat,"rhythm-only: blocks NORM, no superclass",294,214
+713426002,,maps to CD,246,246
+233917008,AVB — atrioventricular block,maps to CD,244,244
+164909002,LFBBB — left front bundle branch block,maps to CD,240,240
+251223006,,"ignored (form/rhythm/other, no superclass, does not block NORM)",215,116
+106068003,,"ignored (form/rhythm/other, no superclass, does not block NORM)",215,89
+733534002,,maps to CD,213,213
+164931005,STTU — ST tilt up,maps to STTC,176,176
+251199005,CCR — countercolockwise rotation,"ignored (form/rhythm/other, no superclass, does not block NORM)",162,94
+164912004,PWC — P wave Change,"ignored (form/rhythm/other, no superclass, does not block NORM)",142,92
+29320008,,"rhythm-only: blocks NORM, no superclass",139,107
+164937009,UW — U wave,"ignored (form/rhythm/other, no superclass, does not block NORM)",136,113
+164865005,MISW — Myocardial infraction in the side wall,maps to MI,123,123
+13640000,VFW — ventricular fusion wave,maps to STTC,116,116
+89792004,RVH — right ventricle hypertrophy,maps to HYP,110,110
+425856008,,"ignored (form/rhythm/other, no superclass, does not block NORM)",109,58
+251205003,,"ignored (form/rhythm/other, no superclass, does not block NORM)",106,74
+81898007,,"ignored (form/rhythm/other, no superclass, does not block NORM)",96,23
+251198002,CR — colockwise rotation,"ignored (form/rhythm/other, no superclass, does not block NORM)",76,46
+27885002,3AVB — 3 degree atrioventricular block,maps to CD,76,76
+426995002,JEB — junctional escape beat,"rhythm-only: blocks NORM, no superclass",75,60
+74390002,WPW — WPW,maps to CD,72,72
+195042002,2AVB — 2 degree atrioventricular block,maps to CD,66,66
+251170000,,"ignored (form/rhythm/other, no superclass, does not block NORM)",62,41
+50799005,,"ignored (form/rhythm/other, no superclass, does not block NORM)",59,38
+164896001,,"ignored (form/rhythm/other, no superclass, does not block NORM)",59,2
+54329005,,maps to MI,57,57
+75532003,VEB — ventricular escape beat,"ignored (form/rhythm/other, no superclass, does not block NORM)",56,39
+164947007,PRIE — PR interval extension,maps to CD,52,52
+57054005,,maps to MI,49,49
+446358003,RAH — right atrial hypertrophy,maps to HYP,36,36
+67751000119106,,"ignored (form/rhythm/other, no superclass, does not block NORM)",36,21
+5609005,,"ignored (form/rhythm/other, no superclass, does not block NORM)",33,12
+54016002,2AVB1 — 2 degree atrioventricular block(Type one),maps to CD,31,31
+233897008,AVRT — Atrioventricular Reentrant Tachycardia,"ignored (form/rhythm/other, no superclass, does not block NORM)",26,9
+426648003,,"ignored (form/rhythm/other, no superclass, does not block NORM)",24,18
+49578007,,"ignored (form/rhythm/other, no superclass, does not block NORM)",23,15
+251187003,,"ignored (form/rhythm/other, no superclass, does not block NORM)",17,9
+251166008,,"ignored (form/rhythm/other, no superclass, does not block NORM)",16,5
+233892002,,"ignored (form/rhythm/other, no superclass, does not block NORM)",16,10
+61277005,,"ignored (form/rhythm/other, no superclass, does not block NORM)",14,4
+195060002,VPE — ventricular preexcitation,maps to CD,12,12
+426664006,,"ignored (form/rhythm/other, no superclass, does not block NORM)",12,10
+251164006,JPT — junctional premature beat,"ignored (form/rhythm/other, no superclass, does not block NORM)",11,6
+63593006,,"ignored (form/rhythm/other, no superclass, does not block NORM)",9,3
+251180001,VET — ventricular escape trigeminy,"ignored (form/rhythm/other, no superclass, does not block NORM)",8,2
+446813000,,maps to HYP,8,8
+17366009,,"ignored (form/rhythm/other, no superclass, does not block NORM)",7,2
+426627000,,"ignored (form/rhythm/other, no superclass, does not block NORM)",7,6
+111288001,,"ignored (form/rhythm/other, no superclass, does not block NORM)",7,0
+426183003,,"ignored (form/rhythm/other, no superclass, does not block NORM)",7,4
+251120003,,"rhythm-only: blocks NORM, no superclass",6,5
+65778007,,"ignored (form/rhythm/other, no superclass, does not block NORM)",5,2
+445211001,,"ignored (form/rhythm/other, no superclass, does not block NORM)",5,5
+418818005,,"ignored (form/rhythm/other, no superclass, does not block NORM)",5,5
+251173003,ABI — atrial bigeminy,"ignored (form/rhythm/other, no superclass, does not block NORM)",3,2
+164942001,FQRS — fQRS Wave,"ignored (form/rhythm/other, no superclass, does not block NORM)",3,3
+11157007,VB — ventricular bigeminy,"ignored (form/rhythm/other, no superclass, does not block NORM)",3,3
+195101003,SAAWR — Sinus Atrium to Atrial Wandering Rhythm,"ignored (form/rhythm/other, no superclass, does not block NORM)",2,2
+77867006,,"ignored (form/rhythm/other, no superclass, does not block NORM)",2,1
+67741000119109,,maps to HYP,1,1
