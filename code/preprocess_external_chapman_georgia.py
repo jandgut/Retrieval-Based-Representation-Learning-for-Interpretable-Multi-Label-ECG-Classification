@@ -110,10 +110,12 @@ SNOMED_TO_SUPER = {
     "164909002": {"CD"},   # left bundle branch block (generic parent → CLBBB/ILBBB)
     "733534002": {"CD"},   # complete LBBB
     "445118002": {"CD"},   # left anterior fascicular block  (LAFB)
-    "164947007": {"CD"},   # left posterior fascicular block (LPFB)
+    "164947007": {"CD"},   # prolonged PR interval (defining criterion of 1AVB; Chapman PRIE)
     "59118001":  {"CD"},   # right bundle branch block (generic parent → CRBBB/IRBBB)
     "713427006": {"CD"},   # complete RBBB
     "713426002": {"CD"},   # incomplete RBBB
+    "251120003": {"CD"},   # incomplete LBBB (PTB-XL ILBBB -> CD)
+    "6374002":   {"CD"},   # bundle branch block, unspecified
     "164942007": {"CD"},   # incomplete LBBB
     "698252002": {"CD"},   # non-specific intraventricular conduction disorder (IVCD)
  
@@ -127,9 +129,10 @@ SNOMED_TO_SUPER = {
     # =========================================================
     # Ventricular hypertrophy  (PTB-XL: LVH, RVH, SEHYP)
     "164873001": {"HYP"},  # left ventricular hypertrophy (LVH)
-    "55827005":  {"HYP"},  # LVH — broader SNOMED parent used in Georgia
+    # 55827005 (left ventricular high voltage) is deliberately unmapped: PTB-XL keeps voltage
+    # criteria (VCLVH, HVOLT) as form statements outside HYP.
     "89792004":  {"HYP"},  # right ventricular hypertrophy (RVH)
-    "253339007": {"HYP"},  # septal hypertrophy (SEHYP)
+    "253339007": {"HYP"},  # right atrial abnormality (CinC 2021 name)
  
     # Atrial enlargement / overload  (PTB-XL: LAO/LAE, RAO/RAE)
     "67741000119109": {"HYP"},  # left atrial enlargement (LAE)
@@ -145,18 +148,18 @@ SNOMED_TO_SUPER = {
     # Generic / parent codes
     "164865005": {"MI"},   # myocardial infarction (generic)
     "57054005":  {"MI"},   # acute myocardial infarction
-    "54329005":  {"MI"},   # old (healed) myocardial infarction
+    "54329005":  {"MI"},   # anterior myocardial infarction
  
     # Localisation-specific MI codes used by Georgia
-    "164867002": {"MI"},   # inferior MI        (IMI)
-    "164861001": {"MI"},   # anterior MI        (AMI)
+    "164867002": {"MI"},   # old myocardial infarction
+    "164861001": {"MI"},   # myocardial ischemia (CinC 2021 name; absent from Chapman)
     "164862008": {"MI"},   # posterior MI       (PMI)
     "164863003": {"MI"},   # lateral MI         (LMI)
     "164866006": {"MI"},   # septal MI
  
     # Subendocardial injury codes  (PTB-XL maps INJAS/INJAL/INJIN/INJLA/INJIL → MI)
     # SNOMED code for subendocardial injury:
-    "425623009": {"MI"},   # subendocardial ischemia / injury
+    "425623009": {"MI"},   # lateral ischaemia (CinC 2021 name; absent from Chapman)
     "52674009":  {"MI"},   # ischemia of heart (when used as injury-type label)
  
     # =========================================================
@@ -175,12 +178,11 @@ SNOMED_TO_SUPER = {
  
     # Ischemic ST-T changes  (ISC_ family → STTC)
     "418289004": {"STTC"}, # ischemia-related T-wave change
-    "428417006": {"STTC"}, # ischemic ST segment change (ISC_)
+    "428417006": {"STTC"}, # early repolarization
     "413444003": {"STTC"}, # ischemic chest pain with ST change (maps to STTC in challenge)
  
     # Long QT / drug/electrolyte effect  (PTB-XL: LNGQT, DIG, EL → STTC)
     "111975006": {"STTC"}, # prolonged QT interval (LNGQT)
-    "13640000":  {"STTC"}, # digitalis effect (DIG)
 }
  
 # ---------------------------------------------------------------------------
@@ -193,24 +195,24 @@ NORMAL_SNOMED = {
 }
  
 # ---------------------------------------------------------------------------
-# Rhythm-only SNOMED codes that should BLOCK NORM assignment but
+# Rhythm-only and ventricular-ectopy SNOMED codes that BLOCK NORM assignment but
 # do NOT themselves map to any PTB-XL diagnostic superclass.
-# These correspond to PTB-XL rhythm statements (rhythm=1.0, diagnostic=NaN).
+# These correspond to PTB-XL rhythm statements (rhythm=1.0, diagnostic=NaN) and to
+# ventricular ectopy (PVC, ventricular premature beats, fusion beats).
 # ---------------------------------------------------------------------------
 RHYTHM_ONLY_SNOMED = {
     "164889003",   # atrial fibrillation  (AFIB)
     "164890007",   # atrial flutter       (AFLT)
-    "427172004",   # supraventricular tachycardia (SVARR)
-    "426761007",   # sinus tachycardia    (STACH)
-    "426995002",   # sinus bradycardia    (SBRAD)
+    "427172004",   # premature ventricular contractions
+    "426761007",   # supraventricular tachycardia
+    "426995002",   # junctional escape
     "427393009",   # sinus arrhythmia     (SARRH)
-    "251120003",   # supraventricular premature beat (PAC-like)
     "17338001",    # ventricular premature beat (PVC-like)
-    "6374002",     # bundle branch reentrant tachycardia / bigeminy
-    "233896004",   # junctional tachycardia
+    "13640000",    # ventricular fusion beats (ventricular ectopy)
+    "233896004",   # AV nodal re-entrant tachycardia (Chapman AVNRT)
     "10742009",    # sick sinus syndrome
-    "49260003",    # junctional escape rhythm
-    "29320008",    # ectopic rhythm
+    "49260003",    # idioventricular rhythm
+    "29320008",    # atrioventricular junctional rhythm
 }
  
 # ---------------------------------------------------------------------------
